@@ -1,0 +1,10 @@
+{
+  "train": [
+    "ballet_01.npz"
+  ],
+  "test": [
+    "ballet_02.npz"
+  ],
+  "sequence_length": 30,
+  "stride": 15
+}
