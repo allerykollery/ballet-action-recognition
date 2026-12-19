@@ -1,0 +1,56 @@
+{
+  "grand_battement": {
+    "up_ratio": {
+      "median": 0.3495,
+      "min": 0.166,
+      "max": 0.587
+    },
+    "max_height_m": {
+      "median": 1.6795,
+      "min": 1.263,
+      "max": 1.89
+    },
+    "hold_ratio": {
+      "median": 0.0865,
+      "min": 0.05,
+      "max": 0.382
+    },
+    "up_speed_p90": {
+      "median": 5.6425,
+      "min": 3.65,
+      "max": 6.527
+    },
+    "mean_up_bout_s": {
+      "median": 0.77,
+      "min": 0.57,
+      "max": 0.97
+    }
+  },
+  "arabesque": {
+    "up_ratio": {
+      "median": 0.562,
+      "min": 0.028,
+      "max": 0.883
+    },
+    "max_height_m": {
+      "median": 1.1115,
+      "min": 0.438,
+      "max": 1.583
+    },
+    "hold_ratio": {
+      "median": 0.681,
+      "min": 0.421,
+      "max": 0.931
+    },
+    "up_speed_p90": {
+      "median": 1.222,
+      "min": 0.404,
+      "max": 4.33
+    },
+    "mean_up_bout_s": {
+      "median": 2.745,
+      "min": 0.59,
+      "max": 15.87
+    }
+  }
+}

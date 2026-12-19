@@ -1,0 +1,194 @@
+{
+  "plie_01": {
+    "class": "demi_plie",
+    "fps": 24.0,
+    "frames": 135,
+    "detected": 135,
+    "missing": 0,
+    "leg_visibility": 0.982
+  },
+  "plie_02": {
+    "class": "demi_plie",
+    "fps": 30.0,
+    "frames": 420,
+    "detected": 420,
+    "missing": 0,
+    "leg_visibility": 0.919
+  },
+  "plie_03": {
+    "class": "demi_plie",
+    "fps": 30.0,
+    "frames": 990,
+    "detected": 990,
+    "missing": 0,
+    "leg_visibility": 0.983
+  },
+  "plie_04": {
+    "class": "demi_plie",
+    "fps": 24.0,
+    "frames": 77,
+    "detected": 77,
+    "missing": 0,
+    "leg_visibility": 0.979
+  },
+  "plie_05": {
+    "class": "demi_plie",
+    "fps": 24.0,
+    "frames": 84,
+    "detected": 84,
+    "missing": 0,
+    "leg_visibility": 0.974
+  },
+  "plie_06": {
+    "class": "demi_plie",
+    "fps": 30.0,
+    "frames": 210,
+    "detected": 210,
+    "missing": 0,
+    "leg_visibility": 0.948
+  },
+  "plie_07": {
+    "class": "demi_plie",
+    "fps": 30.0,
+    "frames": 150,
+    "detected": 150,
+    "missing": 0,
+    "leg_visibility": 0.976
+  },
+  "plie_08": {
+    "class": "demi_plie",
+    "fps": 29.97,
+    "frames": 721,
+    "detected": 721,
+    "missing": 0,
+    "leg_visibility": 0.986
+  },
+  "battement_01": {
+    "class": "grand_battement",
+    "fps": 23.976,
+    "frames": 289,
+    "detected": 289,
+    "missing": 0,
+    "leg_visibility": 0.928
+  },
+  "battement_02": {
+    "class": "grand_battement",
+    "fps": 29.97,
+    "frames": 825,
+    "detected": 825,
+    "missing": 0,
+    "leg_visibility": 0.926
+  },
+  "battement_03": {
+    "class": "grand_battement",
+    "fps": 23.976,
+    "frames": 792,
+    "detected": 792,
+    "missing": 0,
+    "leg_visibility": 0.945
+  },
+  "battement_04": {
+    "class": "grand_battement",
+    "fps": 23.976,
+    "frames": 816,
+    "detected": 815,
+    "missing": 1,
+    "leg_visibility": 0.945
+  },
+  "battement_05": {
+    "class": "grand_battement",
+    "fps": 23.976,
+    "frames": 336,
+    "detected": 336,
+    "missing": 0,
+    "leg_visibility": 0.98
+  },
+  "battement_06": {
+    "class": "grand_battement",
+    "fps": 25.0,
+    "frames": 725,
+    "detected": 725,
+    "missing": 0,
+    "leg_visibility": 0.934
+  },
+  "battement_07": {
+    "class": "grand_battement",
+    "fps": 30.0,
+    "frames": 1530,
+    "detected": 1530,
+    "missing": 0,
+    "leg_visibility": 0.922
+  },
+  "battement_08": {
+    "class": "grand_battement",
+    "fps": 30.0,
+    "frames": 234,
+    "detected": 234,
+    "missing": 0,
+    "leg_visibility": 0.938
+  },
+  "arabesque_01": {
+    "class": "arabesque",
+    "fps": 25.0,
+    "frames": 563,
+    "detected": 561,
+    "missing": 2,
+    "leg_visibility": 0.887
+  },
+  "arabesque_02": {
+    "class": "arabesque",
+    "fps": 29.97,
+    "frames": 480,
+    "detected": 480,
+    "missing": 0,
+    "leg_visibility": 0.915
+  },
+  "arabesque_03": {
+    "class": "arabesque",
+    "fps": 30.0,
+    "frames": 795,
+    "detected": 795,
+    "missing": 0,
+    "leg_visibility": 0.976
+  },
+  "arabesque_04": {
+    "class": "arabesque",
+    "fps": 24.0,
+    "frames": 672,
+    "detected": 672,
+    "missing": 0,
+    "leg_visibility": 0.964
+  },
+  "arabesque_05": {
+    "class": "arabesque",
+    "fps": 25.0,
+    "frames": 450,
+    "detected": 450,
+    "missing": 0,
+    "leg_visibility": 0.968
+  },
+  "arabesque_06": {
+    "class": "arabesque",
+    "fps": 29.97,
+    "frames": 300,
+    "detected": 300,
+    "missing": 0,
+    "leg_visibility": 0.966
+  },
+  "arabesque_07": {
+    "class": "arabesque",
+    "fps": 29.97,
+    "frames": 990,
+    "detected": 990,
+    "missing": 0,
+    "leg_visibility": 0.967
+  },
+  "arabesque_08": {
+    "class": "arabesque",
+    "fps": 25.0,
+    "frames": 400,
+    "detected": 400,
+    "missing": 0,
+    "leg_visibility": 0.976
+  }
+}

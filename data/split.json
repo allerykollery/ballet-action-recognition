@@ -1,0 +1,42 @@
+{
+  "train": [
+    "arabesque_02",
+    "arabesque_04",
+    "arabesque_05",
+    "arabesque_06",
+    "arabesque_07",
+    "battement_02",
+    "battement_03",
+    "battement_04",
+    "battement_06",
+    "battement_07",
+    "plie_01",
+    "plie_02",
+    "plie_05",
+    "plie_06",
+    "plie_07"
+  ],
+  "val": [
+    "arabesque_08",
+    "battement_05",
+    "plie_08"
+  ],
+  "test": [
+    "arabesque_01",
+    "arabesque_03",
+    "battement_01",
+    "battement_08",
+    "plie_03",
+    "plie_04"
+  ],
+  "rule": [
+    "Rule (decided before any training result was seen):",
+    "  1. A clip whose YouTube channel appears more than once in data/clips.csv",
+    "     (in any class) always goes to TRAIN, so the same channel/studio/dancer",
+    "     can never be on both sides of the split.",
+    "  2. From the remaining channel-unique clips of each class, a seeded random",
+    "     permutation (seed 42) picks 2 TEST clips and 1 VAL clip.",
+    "  3. Everything else is TRAIN  ->  5 train / 1 val / 2 test per class."
+  ],
+  "seed": 42
+}

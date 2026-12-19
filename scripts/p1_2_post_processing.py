@@ -27,8 +27,8 @@ import sys
 import numpy as np
 
 PROJECT = Path(__file__).resolve().parent.parent
-RAW_DIR = PROJECT / "data" / "raw_keypoints"
-OUT_DIR = PROJECT / "data" / "processed_foot_contact"
+RAW_DIR = PROJECT / "week14_single_class" / "data" / "raw_keypoints"
+OUT_DIR = PROJECT / "week14_single_class" / "data" / "processed_foot_contact"
 VIDEO_NAMES = ("ballet_01", "ballet_02")
 
 # MediaPipe BlazePose landmark IDs; user's ballet is predominantly two-foot planted.

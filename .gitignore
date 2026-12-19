@@ -1,0 +1,7 @@
+# Videos are not allowed in the repository (course rule)
+*.mp4
+*.mov
+*.avi
+*.mkv
+__pycache__/
+data/dataset/
